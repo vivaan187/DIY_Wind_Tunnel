@@ -18,3 +18,5 @@ On the geometry side, the following values need to be decided upon:
 2. **Model Blockage**
 3. **Diffuser Expansion**
 4. **Fan-to-Test-Section Area**
+
+The calculations will be done in the next file. 
