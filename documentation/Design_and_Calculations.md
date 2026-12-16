@@ -139,21 +139,21 @@ Because $\beta_{\text{hc}} > \beta_{\text{mesh}}$, the central $22\text{ cm} \ti
 
 Turbulence intensity is defined as the ratio of root-mean-square velocity fluctuations to the mean flow velocity:
 
-$$I = \frac{u'}{U}, \qquad u' = \sqrt{\frac{1}{3}\left({u'_x}^2 + {u'_y}^2 + {u'_z}^2\right)}$$
+$$I = \frac{u'}{U}, \qquad u' = \sqrt{\frac{1}{3}\left((u'_x)^2 + (u'_y)^2 + (u'_z)^2\right)}$$
 
 Applying Prandtl's rapid-distortion approximation across a contraction of nominal ratio $CR = 6.25$:
 
-1. **Mean Velocity Non-Uniformity Compression** (from constant total pressure along streamlines):
+1. Mean Velocity Non-Uniformity Compression (from constant total pressure along streamlines):
    $$\left(\frac{\Delta U}{U}\right)_{\text{out}} = \frac{1}{CR^2}\left(\frac{\Delta U}{U}\right)_{\text{in}} = \frac{1}{6.25^2}\left(\frac{\Delta U}{U}\right)_{\text{in}} \approx 0.0256\left(\frac{\Delta U}{U}\right)_{\text{in}}$$
    For example, a $20\%$ velocity non-uniformity entering the contraction will theoretically be compressed to $\approx 0.51\%$ at the contraction exit.
 
-2. **Turbulence Intensity Attenuation:**
-   * Streamwise component:
+2. Turbulence Intensity Attenuation:
+   - Streamwise component:
      $$\frac{(u'_x/U)_{\text{out}}}{(u'_x/U)_{\text{in}}} \approx \frac{1}{CR^2} \approx 0.026 \quad (\sim 97\%\text{ theoretical reduction})$$
-   * Transverse (lateral) components:
+   - Transverse (lateral) components:
      $$\frac{(u'_y/U)_{\text{out}}}{(u'_y/U)_{\text{in}}} \approx \frac{1}{\sqrt{CR}} = \frac{1}{2.5} = 0.40 \quad (60\%\text{ reduction})$$
 
-Because the open blower fan will discharge directly toward the inlet screen with higher initial swirl and wake fluctuations ($I_{\text{in}} \approx 5\%\text{--}10\%$) than quiescent room air, the combined action of the $2\text{ mm}$ inlet screen, the contraction cone, and the outlet honeycomb will damp lateral and rotational fluctuations. Allowing $5\text{--}10$ straw diameters ($6\text{--}12\text{ cm}$) downstream of the honeycomb for cell-wall micro-wakes to decay, the turbulence intensity at the central test station is projected to fall within **$1.5\%\text{--}3.5\%$** (to be verified experimentally once constructed).
+Because the open blower fan will discharge directly toward the inlet screen with higher initial swirl and wake fluctuations ($I_{\text{in}} \approx 5\%$) than quiescent room air, the combined action of the $2\text{ mm}$ inlet screen, the contraction cone, and the outlet honeycomb will damp lateral and rotational fluctuations. Allowing $5\text{--}10$ straw diameters ($6\text{--}12\text{ cm}$) downstream of the honeycomb for cell-wall micro-wakes to decay, the turbulence intensity at the central test station is projected to fall within $1.5\%$ (to be verified experimentally once constructed).
 
 ---
 
@@ -245,8 +245,9 @@ The four bounding walls of the square-cross-section contraction cone (top wall $
   subject to $0 \le x \le 493.9299546$ and $-h(x) \le y \le h(x)$.
 
 * **Left Wall ($-z$):**
-  $$z = -\left(\left(\frac{40\sqrt{770}}{2}\right)-\left(\left(\frac{40\sqrt{770}}{2}\cdot0.89\right)}\right)\dots\right) \implies z = -h(x)$$
-  *(Full explicit form matching $+z$ negated across $0 \le x \le 493.9299546$ and $-h(x) \le y \le h(x)$).*
+ $$z = -\left(\left(\frac{40\sqrt{770}}{2}\right) - \left(\frac{40\sqrt{770}}{2}\cdot 0.89\right)\dots\right) \implies z = -h(x)$$
+
+(Full explicit form matching $+z$ negated across $0 \le x \le 493.9299546$ and $-h(x) \le y \le h(x)$).
 
 The polynomial $P(\xi) = 6\xi^5 - 15\xi^4 + 10\xi^3$ enforces zero slope and zero curvature at both ends:
 
